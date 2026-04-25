@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Kebijakan Privasi aplikasi Meng Meng oleh Sinar Oxygen."
+    >
+    <title>Kebijakan Privasi Meng Meng</title>
+    <link rel="icon" href="icon.png">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f7fb;
+        --panel: #ffffff;
+        --ink: #172033;
+        --muted: #5b6578;
+        --line: #dfe5ef;
+        --brand: #16835f;
+        --brand-dark: #0f6247;
+        --accent: #e7f6ef;
+        --shadow: 0 18px 48px rgba(24, 39, 75, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at top left, rgba(22, 131, 95, 0.14), transparent 34rem),
+          linear-gradient(180deg, #fbfcff 0%, var(--bg) 100%);
+        color: var(--ink);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.65;
+      }
+
+      .page {
+        width: min(1040px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 56px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 18px 0 40px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .brand img {
+        width: 56px;
+        height: 56px;
+        border-radius: 14px;
+        box-shadow: 0 10px 28px rgba(17, 96, 70, 0.2);
+      }
+
+      .brand strong {
+        display: block;
+        font-size: 1.05rem;
+      }
+
+      .brand span,
+      .updated {
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 280px;
+        gap: 32px;
+        align-items: center;
+        padding: 42px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2.1rem, 6vw, 4.6rem);
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 680px;
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.08rem;
+      }
+
+      .hero-card {
+        padding: 24px;
+        background: var(--accent);
+        border: 1px solid #c7ead8;
+        border-radius: 8px;
+      }
+
+      .hero-card img {
+        display: block;
+        width: 96px;
+        height: 96px;
+        margin-bottom: 18px;
+        border-radius: 22px;
+      }
+
+      .hero-card dl {
+        margin: 0;
+      }
+
+      .hero-card dt {
+        color: var(--brand-dark);
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .hero-card dd {
+        margin: 4px 0 16px;
+        color: var(--ink);
+        font-weight: 650;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 32px;
+        margin-top: 32px;
+        align-items: start;
+      }
+
+      nav {
+        position: sticky;
+        top: 24px;
+        padding: 22px;
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        backdrop-filter: blur(10px);
+      }
+
+      nav p {
+        margin: 0 0 12px;
+        color: var(--brand-dark);
+        font-weight: 800;
+      }
+
+      nav a {
+        display: block;
+        padding: 8px 0;
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      nav a:hover {
+        color: var(--brand-dark);
+      }
+
+      .content {
+        padding: 34px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(24, 39, 75, 0.07);
+      }
+
+      section + section {
+        margin-top: 34px;
+        padding-top: 30px;
+        border-top: 1px solid var(--line);
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.36rem;
+        line-height: 1.25;
+      }
+
+      p,
+      ul {
+        margin-top: 0;
+      }
+
+      p:last-child,
+      ul:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        padding-left: 1.2rem;
+      }
+
+      li + li {
+        margin-top: 8px;
+      }
+
+      a {
+        color: var(--brand-dark);
+        font-weight: 650;
+      }
+
+      .notice {
+        margin-top: 28px;
+        padding: 18px 20px;
+        background: #fff8e8;
+        border: 1px solid #f2d18b;
+        border-radius: 8px;
+        color: #6f4d10;
+      }
+
+      footer {
+        margin-top: 32px;
+        color: var(--muted);
+        text-align: center;
+        font-size: 0.94rem;
+      }
+
+      @media (max-width: 820px) {
+        header,
+        .hero {
+          display: block;
+        }
+
+        .updated {
+          margin-top: 18px;
+        }
+
+        .hero {
+          padding: 28px;
+        }
+
+        .hero-card {
+          margin-top: 26px;
+        }
+
+        main {
+          display: block;
+        }
+
+        nav {
+          position: static;
+          margin-bottom: 20px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .page {
+          width: min(100% - 22px, 1040px);
+          padding-top: 18px;
+        }
+
+        .brand img {
+          width: 48px;
+          height: 48px;
+        }
+
+        .hero,
+        .content,
+        nav {
+          padding: 22px;
+        }
+
+        h1 {
+          font-size: 2.35rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header aria-label="Identitas aplikasi">
+        <div class="brand">
+          <img src="icon.png" alt="Ikon aplikasi Meng Meng">
+          <div>
+            <strong>Meng Meng</strong>
+            <span>Sinar Oxygen</span>
+          </div>
+        </div>
+        <div class="updated">Terakhir diperbarui: 25 April 2026</div>
+      </header>
+
+      <div class="hero">
+        <div>
+          <h1>Kebijakan Privasi</h1>
+          <p class="lead">
+            Halaman ini menjelaskan bagaimana aplikasi Meng Meng menangani data
+            pengguna. Kebijakan ini disusun untuk memberikan informasi yang jelas
+            kepada pengguna, orang tua, wali, dan pihak platform aplikasi.
+          </p>
+        </div>
+        <aside class="hero-card" aria-label="Informasi aplikasi">
+          <img src="icon.png" alt="">
+          <dl>
+            <dt>Aplikasi</dt>
+            <dd>Meng Meng</dd>
+            <dt>Organisasi</dt>
+            <dd>Sinar Oxygen</dd>
+            <dt>Kontak</dt>
+            <dd>oxygensinar@gmail.com</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <main>
+        <nav aria-label="Daftar isi">
+          <p>Daftar Isi</p>
+          <a href="#ringkasan">Ringkasan</a>
+          <a href="#data">Data yang Diproses</a>
+          <a href="#penyimpanan">Penyimpanan Lokal</a>
+          <a href="#anak">Pengguna Anak</a>
+          <a href="#pihak-ketiga">Pihak Ketiga</a>
+          <a href="#keamanan">Keamanan</a>
+          <a href="#hak">Hak Pengguna</a>
+          <a href="#perubahan">Perubahan Kebijakan</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <article class="content">
+          <section id="ringkasan">
+            <h2>Ringkasan</h2>
+            <p>
+              Meng Meng adalah aplikasi permainan edukatif. Aplikasi ini tidak
+              meminta pengguna membuat akun, tidak mengumpulkan nama, alamat,
+              nomor telepon, lokasi presisi, foto, kontak, atau informasi
+              identitas pribadi lainnya.
+            </p>
+          </section>
+
+          <section id="data">
+            <h2>Data yang Diproses</h2>
+            <p>
+              Aplikasi dapat memproses data sederhana yang dibutuhkan agar
+              pengalaman bermain berjalan dengan baik, seperti skor tertinggi,
+              preferensi bahasa, dan pilihan tampilan di dalam aplikasi.
+            </p>
+            <ul>
+              <li>Data tersebut digunakan untuk menampilkan progres dan pengaturan pengguna.</li>
+              <li>Data tidak digunakan untuk pelacakan lintas aplikasi atau iklan bertarget.</li>
+              <li>Data tidak dijual, disewakan, atau dibagikan untuk tujuan komersial.</li>
+            </ul>
+          </section>
+
+          <section id="penyimpanan">
+            <h2>Penyimpanan Lokal</h2>
+            <p>
+              Skor dan pengaturan aplikasi disimpan secara lokal di perangkat
+              pengguna. Sinar Oxygen tidak menerima atau menyimpan data tersebut
+              di server eksternal melalui aplikasi Meng Meng.
+            </p>
+            <p>
+              Pengguna dapat menghapus data lokal dengan menghapus data aplikasi
+              melalui pengaturan perangkat atau dengan menghapus aplikasi dari
+              perangkat.
+            </p>
+          </section>
+
+          <section id="anak">
+            <h2>Pengguna Anak</h2>
+            <p>
+              Meng Meng dirancang sebagai permainan edukatif yang dapat digunakan
+              oleh anak-anak dengan pendampingan orang tua atau wali. Aplikasi
+              tidak meminta anak memberikan informasi pribadi.
+            </p>
+            <p>
+              Jika orang tua atau wali memiliki pertanyaan terkait privasi,
+              silakan menghubungi Sinar Oxygen melalui email yang tercantum di
+              halaman ini.
+            </p>
+          </section>
+
+          <section id="pihak-ketiga">
+            <h2>Layanan Pihak Ketiga</h2>
+            <p>
+              Aplikasi Meng Meng tidak menggunakan akun pihak ketiga, analitik,
+              jaringan iklan, atau layanan login sosial di dalam pengalaman
+              bermain utama.
+            </p>
+            <p>
+              Distribusi aplikasi melalui toko aplikasi dapat tunduk pada
+              kebijakan privasi masing-masing platform, seperti Google Play atau
+              Apple App Store.
+            </p>
+          </section>
+
+          <section id="keamanan">
+            <h2>Keamanan</h2>
+            <p>
+              Karena data aplikasi disimpan di perangkat pengguna, keamanan data
+              juga bergantung pada keamanan perangkat tersebut. Pengguna
+              dianjurkan menjaga perangkat tetap aman dan memperbarui sistem
+              operasi secara berkala.
+            </p>
+          </section>
+
+          <section id="hak">
+            <h2>Hak Pengguna</h2>
+            <p>
+              Pengguna dapat mengatur ulang atau menghapus data lokal aplikasi
+              melalui fitur pengaturan perangkat. Untuk pertanyaan terkait
+              privasi, pengguna dapat menghubungi Sinar Oxygen melalui email.
+            </p>
+          </section>
+
+          <section id="perubahan">
+            <h2>Perubahan Kebijakan</h2>
+            <p>
+              Kebijakan Privasi ini dapat diperbarui dari waktu ke waktu. Jika
+              terdapat perubahan penting, tanggal pembaruan pada bagian atas
+              halaman akan disesuaikan.
+            </p>
+          </section>
+
+          <section id="kontak">
+            <h2>Kontak</h2>
+            <p>
+              Untuk pertanyaan, permintaan, atau klarifikasi terkait Kebijakan
+              Privasi Meng Meng, hubungi:
+              <a href="mailto:oxygensinar@gmail.com">oxygensinar@gmail.com</a>.
+            </p>
+            <div class="notice">
+              Dokumen ini adalah informasi kebijakan privasi aplikasi dan bukan
+              nasihat hukum. Untuk kebutuhan kepatuhan khusus, lakukan peninjauan
+              sesuai persyaratan platform dan yurisdiksi yang berlaku.
+            </div>
+          </section>
+        </article>
+      </main>
+
+      <footer>
+        &copy; 2026 Sinar Oxygen. Semua hak dilindungi.
+      </footer>
+    </div>
+  </body>
+</html>
